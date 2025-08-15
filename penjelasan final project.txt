@@ -1,0 +1,7 @@
+dalam final project ini terdapat 3 halaman yaitu
+1. Halaman Utama
+2. Halaman detail
+3. Halaman Profile/About Author
+
+halaman profile terdapat dibagian bawah layar hp, jadi tanpa harus scroll kebawah 
+terima kasih yang ada di profile hanya dimaksudkan untuk shape, sekian terimakasih:)
